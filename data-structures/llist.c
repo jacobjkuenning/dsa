@@ -9,7 +9,7 @@ llist* create_llist(){
     list->size = 0;
     return list;
 }
-    
+        
 void delete_llist(llist* list, void (*llist_n_removal) (llist_n* node)){
     llist_n* ptr = list->head;
     while (ptr){

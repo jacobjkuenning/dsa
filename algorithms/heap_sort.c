@@ -1,4 +1,4 @@
-#include "heap.h"
+#include "heap_sort.h"
 #include "../helper/utils.h"
 
 void heap_sort(void* arr, int n, size_t size, int(*cmp) (const void* a, const void* b)){
